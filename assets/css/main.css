@@ -8,13 +8,12 @@
    PALETTE & TOKENS
 ═══════════════════════════════════════════════ */
 :root {
-  /* Dress-code palette — blush, sand, terracotta, mist, eucalyptus */
-  --blush:      #ddad97;
-  --sand:       #d0b7a3;
-  --terracotta: #976542;
-  --mist:       #bacccc;
-  --eucalyptus: #5d6d62;
-  --umber:      #6b4530;
+  /* Dress-code palette — chocolate, forest, olive, taupe, rose */
+  --chocolate:  #392820;
+  --forest:     #294537;
+  --olive:      #77796a;
+  --taupe:      #a68d7b;
+  --rose:       #c6aead;
 
   /* Paper & ink */
   --paper:      #f7f3eb;
@@ -50,8 +49,8 @@ body {
 }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
-:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 3px; }
-::selection { background: var(--mist); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+::selection { background: var(--rose); color: var(--ink); }
 
 h1, h2, h3, h4 {
   font-family: var(--display);
@@ -76,7 +75,7 @@ h1, h2, h3, h4 {
   top: 0; bottom: 0;
   left: clamp(0.6rem, 2.4vw, 1.3rem);
   width: 1px;
-  background: var(--blush);
+  background: var(--rose);
 }
 .section { padding-top: clamp(3.2rem, 7vw, 4.8rem); padding-bottom: clamp(3.2rem, 7vw, 4.8rem); }
 
@@ -92,7 +91,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--forest);
 }
 .section-title {
   font-size: clamp(1.9rem, 5.4vw, 2.7rem);
@@ -140,7 +139,7 @@ h1, h2, h3, h4 {
   position: fixed;
   top: 0; left: 0;
   height: 2px; width: 0%;
-  background: var(--terracotta);
+  background: var(--forest);
   z-index: 2000;
   transition: width 0.12s linear;
   pointer-events: none;
@@ -179,8 +178,8 @@ h1, h2, h3, h4 {
   text-decoration: none;
   transition: color 0.2s;
 }
-.nav-logo:hover { color: var(--terracotta); }
-.nav-amp { color: var(--terracotta); }
+.nav-logo:hover { color: var(--forest); }
+.nav-amp { color: var(--forest); }
 /* The hero already says "Nine & Tom" — the compact mark only appears
    once that title has scrolled out of the way */
 #nav.hero-in-view .nav-logo {
@@ -210,7 +209,7 @@ h1, h2, h3, h4 {
   border-bottom: 2px solid transparent;
   transition: color 0.2s, border-color 0.2s;
 }
-.nav-links a:hover { color: var(--ink); border-bottom-color: var(--terracotta); }
+.nav-links a:hover { color: var(--ink); border-bottom-color: var(--forest); }
 .nav-links .nav-rsvp-cta a {
   background: var(--ink);
   color: var(--paper) !important;
@@ -221,8 +220,8 @@ h1, h2, h3, h4 {
   letter-spacing: 0.08em;
 }
 .nav-links .nav-rsvp-cta a:hover {
-  background: var(--terracotta); 
-  border-color: var(--terracotta);
+  background: var(--forest); 
+  border-color: var(--forest);
   color: var(--paper) !important;
 }
 
@@ -291,10 +290,10 @@ h1, h2, h3, h4 {
 }
 .couple-names .ampersand {
   font-size: clamp(1.9rem, 10vw, 3.8rem);
-  color: var(--terracotta);
+  color: var(--forest);
   margin: 0 0.08em;
 }
-.dot-sep { color: var(--blush); }
+.dot-sep { color: var(--rose); }
 
 .hero-meta { margin-top: 1.7rem; }
 .date {
@@ -364,7 +363,7 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
   transition: background 0.25s, border-color 0.25s;
 }
-.rsvp-button:hover { background: var(--terracotta); border-color: var(--terracotta); }
+.rsvp-button:hover { background: var(--forest); border-color: var(--forest); }
 
 
 .hero-button-grid .rsvp-secondary-btn {
@@ -385,7 +384,7 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
   transition: background 0.25s, color 0.25s;
 }
-.rsvp-secondary-btn:hover { background: var(--umber); border-color: var(--umber); color: var(--paper); }
+.rsvp-secondary-btn:hover { background: var(--chocolate); border-color: var(--chocolate); color: var(--paper); }
 
 /* The plate — the photograph, framed and captioned */
 .hero-plate {
@@ -450,7 +449,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--forest);
 }
 .couple-name-main {
   font-family: var(--display);
@@ -472,7 +471,7 @@ h1, h2, h3, h4 {
   font-size: 0.66rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--terracotta);
+  color: var(--forest);
 }
 .couple-facts { list-style: none; display: grid; gap: 0.55rem; }
 .couple-fact {
@@ -607,7 +606,7 @@ h1, h2, h3, h4 {
   font-size: 0.66rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--forest);
   opacity: 0;
   transition: opacity 0.8s ease;
 }
@@ -637,7 +636,7 @@ h1, h2, h3, h4 {
   display: inline-flex;
   align-items: baseline;
   gap: 0.7rem;
-  background: var(--eucalyptus);
+  background: var(--forest);
   color: var(--paper);
   padding: 0.35rem 1rem;
   margin-bottom: 1.1rem;
@@ -647,7 +646,7 @@ h1, h2, h3, h4 {
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
-.tl-part.evening { background: var(--umber); margin-top: 2.4rem; }
+.tl-part.evening { background: var(--chocolate); margin-top: 2.4rem; }
 .tl-part-time { letter-spacing: 0.1em; opacity: 0.8; }
 
 .tl-moment {
@@ -740,7 +739,7 @@ h1, h2, h3, h4 {
 .dresscode-avoid {
   margin-top: 1rem;
   font-style: italic;
-  color: var(--terracotta);
+  color: var(--forest);
 }
 
 /* ═══════════════════════════════════════════════
@@ -917,7 +916,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   text-transform: uppercase;
   transition: background 0.25s, color 0.25s;
 }
-.btn-map:hover { background: var(--umber); border-color: var(--umber); color: var(--paper); }
+.btn-map:hover { background: var(--chocolate); border-color: var(--chocolate); color: var(--paper); }
 
 /* ═══════════════════════════════════════════════
    RSVP — the envelope
@@ -950,7 +949,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
 }
 .env-body {
   position: absolute; inset: 0;
-  background: var(--sand);
+  background: var(--taupe);
   border: 1px solid rgba(35,43,37,0.18);
   overflow: hidden;
 }
@@ -967,9 +966,9 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   transform: translate(-50%, -50%);
   width: 52px; height: 52px;
   border-radius: 50%;
-  background: var(--umber);
+  background: var(--chocolate);
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 2px 10px rgba(107,69,48,0.35);
+  box-shadow: 0 2px 10px rgba(57, 40, 32,0.35);
   z-index: 4;
   transition: opacity 0.25s ease 0.15s, transform 0.25s ease 0.15s;
 }
@@ -990,7 +989,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   top: -1px; left: -1px; right: -1px;
   height: 58%;
   clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
-  background: var(--blush);
+  background: var(--rose);
   transform-origin: top center;
   transform-style: preserve-3d;
   transition: transform 0.72s cubic-bezier(0.4, 0, 0.2, 1);
@@ -1023,7 +1022,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--forest);
 }
 .env-success {
   margin-top: 1.6rem;
@@ -1094,7 +1093,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   top: 0; bottom: 0;
   left: clamp(1.1rem, 3.5vw, 1.7rem);
   width: 1px;
-  background: var(--blush);
+  background: var(--rose);
 }
 .salute {
   font-family: var(--display);
@@ -1134,7 +1133,7 @@ form { display: grid; gap: 1.4rem; }
 .form-group textarea::placeholder { color: #8a857a; font-style: italic; }
 .form-group input:focus,
 .form-group select:focus,
-.form-group textarea:focus { border-color: var(--terracotta); }
+.form-group textarea:focus { border-color: var(--forest); }
 .form-group select {
   cursor: pointer;
   padding-right: 1.6rem;
@@ -1202,16 +1201,16 @@ form { display: grid; gap: 1.4rem; }
   flex: none;
 }
 .session-option input[type="radio"]:checked + .session-label::before {
-  background: var(--eucalyptus);
-  border-color: var(--eucalyptus);
+  background: var(--forest);
+  border-color: var(--forest);
   box-shadow: inset 0 0 0 3px var(--card);
 }
 .session-option input[type="radio"]:checked + .session-label { font-weight: 500; }
 .session-option input[type="radio"]:focus-visible + .session-label {
-  outline: 2px solid var(--terracotta);
+  outline: 2px solid var(--forest);
   outline-offset: 3px;
 }
-.session-label:hover::before { border-color: var(--terracotta); }
+.session-label:hover::before { border-color: var(--forest); }
 
 /* Validation */
 .field-error {
@@ -1239,7 +1238,7 @@ form { display: grid; gap: 1.4rem; }
   transition: color 0.2s, border-color 0.2s;
 }
 .plusone-btn:hover { color: var(--ink); }
-.plusone-btn.active { color: var(--ink); border-bottom-color: var(--eucalyptus); font-weight: 500; }
+.plusone-btn.active { color: var(--ink); border-bottom-color: var(--forest); font-weight: 500; }
 #plusone-name-wrap { display: none; margin-top: 0.8rem; overflow: hidden; }
 
 /* Sign-off — mirrors the name as it is typed */
@@ -1278,7 +1277,7 @@ form { display: grid; gap: 1.4rem; }
   cursor: pointer;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--terracotta); border-color: var(--terracotta); }
+.btn-submit:hover { background: var(--forest); border-color: var(--forest); }
 .btn-submit:disabled { opacity: 0.6; cursor: default; }
 
 /* Success (in-paper fallback) */
@@ -1311,7 +1310,7 @@ form { display: grid; gap: 1.4rem; }
   line-height: 1.15;
   color: var(--ink);
 }
-.footer-names .footer-amp { color: var(--terracotta); }
+.footer-names .footer-amp { color: var(--forest); }
 .footer-date {
   margin-top: 0.5rem;
   font-family: var(--label);
@@ -1321,7 +1320,7 @@ form { display: grid; gap: 1.4rem; }
   text-transform: uppercase;
   color: var(--ink-2);
 }
-.footer-line { width: 54px; height: 1px; background: var(--blush); margin: 1.5rem auto; }
+.footer-line { width: 54px; height: 1px; background: var(--rose); margin: 1.5rem auto; }
 
 .footer-contact-label {
   font-family: var(--label);
@@ -1338,13 +1337,13 @@ form { display: grid; gap: 1.4rem; }
 .footer-contact-email a {
   color: var(--ink);
   text-decoration: none;
-  border-bottom: 1px solid var(--blush);
+  border-bottom: 1px solid var(--rose);
   padding-bottom: 1px;
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 .footer-contact-email a:hover {
-  color: var(--umber);
-  border-color: var(--umber);
+  color: var(--chocolate);
+  border-color: var(--chocolate);
 }
 .footer-contact-note {
   max-width: 34rem;
@@ -1382,11 +1381,11 @@ form { display: grid; gap: 1.4rem; }
     background: none;
     color: var(--ink) !important;
     border: 0;
-    border-left: 2px solid var(--terracotta);
+    border-left: 2px solid var(--forest);
     border-radius: 0;
     padding: 0 0 0 0.7rem;
   }
-  .nav-links .nav-rsvp-cta a:hover { background: none; color: var(--umber) !important; }
+  .nav-links .nav-rsvp-cta a:hover { background: none; color: var(--chocolate) !important; }
   .nav-lang-item {
     display: flex;
     align-items: center;

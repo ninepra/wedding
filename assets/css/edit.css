@@ -34,7 +34,7 @@
   width: 0.95rem;
   height: 0.95rem;
   margin-top: 0.45rem;
-  accent-color: var(--eucalyptus);
+  accent-color: var(--forest);
 }
 .radio-card-label {
   display: block;
@@ -49,12 +49,12 @@
   color: var(--ink-2);
   margin-top: 1px;
 }
-.radio-grid .radio-card:hover .radio-card-label { color: var(--terracotta); }
+.radio-grid .radio-card:hover .radio-card-label { color: var(--forest); }
 .radio-grid .radio-card.selected {
   border-bottom-style: solid;
-  border-bottom-color: var(--eucalyptus);
+  border-bottom-color: var(--forest);
 }
-.radio-grid .radio-card.selected .radio-card-label { color: var(--eucalyptus); }
+.radio-grid .radio-card.selected .radio-card-label { color: var(--forest); }
 
 /* ── Plus one ───────────────────────────────── */
 .plusone-toggle { display: flex; gap: 1.4rem; margin-bottom: 0.4rem; }
@@ -70,7 +70,7 @@
   transition: color 0.2s, border-color 0.2s;
 }
 .toggle-btn:hover { color: var(--ink); }
-.toggle-btn.active { color: var(--ink); border-bottom-color: var(--eucalyptus); font-weight: 500; }
+.toggle-btn.active { color: var(--ink); border-bottom-color: var(--forest); font-weight: 500; }
 .plusone-name-wrap {
   overflow: hidden;
   max-height: 0;
@@ -80,7 +80,7 @@
 
 /* ── Blessing ───────────────────────────────── */
 .blessing-group textarea { min-height: 150px; border-color: var(--ink-2); }
-.blessing-label-icon { color: var(--terracotta); }
+.blessing-label-icon { color: var(--forest); }
 
 .form-note {
   font-size: 0.98rem;

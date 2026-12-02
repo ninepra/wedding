@@ -8,13 +8,12 @@
 ═══════════════════════════════════════════════ */
 
 :root {
-  /* Dress-code palette — blush, sand, terracotta, mist, eucalyptus */
-  --blush:      #ddad97;
-  --sand:       #d0b7a3;
-  --terracotta: #976542;
-  --mist:       #bacccc;
-  --eucalyptus: #5d6d62;
-  --umber:      #6b4530;
+  /* Dress-code palette — chocolate, forest, olive, taupe, rose */
+  --chocolate:  #392820;
+  --forest:     #294537;
+  --olive:      #77796a;
+  --taupe:      #a68d7b;
+  --rose:       #c6aead;
 
   /* Paper & ink */
   --paper:      #f7f3eb;
@@ -48,8 +47,8 @@ body {
   flex-direction: column;
 }
 img { display: block; max-width: 100%; }
-:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 3px; }
-::selection { background: var(--mist); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+::selection { background: var(--rose); color: var(--ink); }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; }
 
 /* ── Header ─────────────────────────────────── */
@@ -74,7 +73,7 @@ header {
   transition: color 0.2s;
 }
 .header-names a:visited { color: inherit; }
-.header-names a:hover, .header-names a:active { color: var(--terracotta); }
+.header-names a:hover, .header-names a:active { color: var(--forest); }
 .header-sub {
   font-family: var(--label);
   font-size: 0.66rem;
@@ -136,7 +135,7 @@ main {
   top: 0; bottom: 0;
   left: clamp(1.2rem, 3.5vw, 1.8rem);
   width: 1px;
-  background: var(--blush);
+  background: var(--rose);
 }
 .card-title {
   font-family: var(--display);
@@ -161,7 +160,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--forest);
   margin-bottom: 0.9rem;
 }
 
@@ -203,7 +202,7 @@ main {
 .form-group textarea::placeholder { color: #8a857a; font-style: italic; }
 .form-group input:not([type="radio"]):not([type="checkbox"]):focus,
 .form-group textarea:focus,
-.form-group select:focus { border-color: var(--terracotta); }
+.form-group select:focus { border-color: var(--forest); }
 
 /* Long answers sit on ruled paper */
 .form-group textarea {
@@ -250,7 +249,7 @@ main {
   margin-top: 0.6rem;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--umber); border-color: var(--umber); }
+.btn-submit:hover { background: var(--chocolate); border-color: var(--chocolate); }
 .btn-submit:disabled { opacity: 0.45; cursor: not-allowed; }
 .btn-submit:disabled:hover { background: var(--ink); border-color: var(--ink); }
 /* "Try again" on the error screens — narrower and centered */
@@ -303,7 +302,7 @@ main {
   margin-bottom: 1.8rem;
   transition: color 0.2s;
 }
-.btn-back:hover { color: var(--terracotta); }
+.btn-back:hover { color: var(--forest); }
 
 .link-back {
   display: inline-block;
@@ -315,7 +314,7 @@ main {
   text-transform: uppercase;
   color: var(--ink-2);
   text-decoration: none;
-  border-bottom: 1px solid var(--blush);
+  border-bottom: 1px solid var(--rose);
   padding-bottom: 2px;
 }
 .link-back:hover { color: var(--ink); border-bottom-color: var(--ink); }
@@ -326,7 +325,7 @@ main {
   display: inline-block;
   width: 34px; height: 34px;
   border: 2px solid var(--rule);
-  border-top-color: var(--terracotta);
+  border-top-color: var(--forest);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   margin-bottom: 1rem;
@@ -343,7 +342,7 @@ main {
   margin-bottom: 0.6rem;
 }
 .success-wrap p, .error-wrap p { color: var(--ink-2); line-height: 1.7; }
-.success-love { margin-top: 0.8rem; font-style: italic; color: var(--terracotta); }
+.success-love { margin-top: 0.8rem; font-style: italic; color: var(--forest); }
 
 /* ── Footer ─────────────────────────────────── */
 footer {
