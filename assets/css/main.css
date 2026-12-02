@@ -10,7 +10,7 @@
 :root {
   /* Dress-code palette, straight off the card */
   --clay:       #e0a08c;
-  --muted-rose: #a47c7e;
+  --bronze:     #927458;
   --rose:       #c6aead;
   --apricot:    #f5c79b;
   --oat:        #dccdb4;
@@ -53,7 +53,7 @@ body {
 }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
-:focus-visible { outline: 2px solid var(--muted-rose); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
 ::selection { background: var(--apricot); color: var(--ink); }
 
 h1, h2, h3, h4 {
@@ -95,7 +95,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--muted-rose);
+  color: var(--bronze);
 }
 .section-title {
   font-size: clamp(1.9rem, 5.4vw, 2.7rem);
@@ -143,7 +143,7 @@ h1, h2, h3, h4 {
   position: fixed;
   top: 0; left: 0;
   height: 2px; width: 0%;
-  background: var(--muted-rose);
+  background: var(--bronze);
   z-index: 2000;
   transition: width 0.12s linear;
   pointer-events: none;
@@ -182,8 +182,8 @@ h1, h2, h3, h4 {
   text-decoration: none;
   transition: color 0.2s;
 }
-.nav-logo:hover { color: var(--muted-rose); }
-.nav-amp { color: var(--muted-rose); }
+.nav-logo:hover { color: var(--bronze); }
+.nav-amp { color: var(--bronze); }
 /* The hero already says "Nine & Tom" — the compact mark only appears
    once that title has scrolled out of the way */
 #nav.hero-in-view .nav-logo {
@@ -213,7 +213,7 @@ h1, h2, h3, h4 {
   border-bottom: 2px solid transparent;
   transition: color 0.2s, border-color 0.2s;
 }
-.nav-links a:hover { color: var(--ink); border-bottom-color: var(--muted-rose); }
+.nav-links a:hover { color: var(--ink); border-bottom-color: var(--bronze); }
 .nav-links .nav-rsvp-cta a {
   background: var(--ink);
   color: var(--paper) !important;
@@ -224,8 +224,8 @@ h1, h2, h3, h4 {
   letter-spacing: 0.08em;
 }
 .nav-links .nav-rsvp-cta a:hover {
-  background: var(--muted-rose); 
-  border-color: var(--muted-rose);
+  background: var(--bronze); 
+  border-color: var(--bronze);
   color: var(--paper) !important;
 }
 
@@ -294,7 +294,7 @@ h1, h2, h3, h4 {
 }
 .couple-names .ampersand {
   font-size: clamp(1.9rem, 10vw, 3.8rem);
-  color: var(--muted-rose);
+  color: var(--bronze);
   margin: 0 0.08em;
 }
 .dot-sep { color: var(--clay); }
@@ -367,7 +367,7 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
   transition: background 0.25s, border-color 0.25s;
 }
-.rsvp-button:hover { background: var(--muted-rose); border-color: var(--muted-rose); }
+.rsvp-button:hover { background: var(--bronze); border-color: var(--bronze); }
 
 
 .hero-button-grid .rsvp-secondary-btn {
@@ -453,7 +453,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--muted-rose);
+  color: var(--bronze);
 }
 .couple-name-main {
   font-family: var(--display);
@@ -475,7 +475,7 @@ h1, h2, h3, h4 {
   font-size: 0.66rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--muted-rose);
+  color: var(--bronze);
 }
 .couple-facts { list-style: none; display: grid; gap: 0.55rem; }
 .couple-fact {
@@ -610,7 +610,7 @@ h1, h2, h3, h4 {
   font-size: 0.66rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--muted-rose);
+  color: var(--bronze);
   opacity: 0;
   transition: opacity 0.8s ease;
 }
@@ -743,7 +743,7 @@ h1, h2, h3, h4 {
 .dresscode-avoid {
   margin-top: 1rem;
   font-style: italic;
-  color: var(--muted-rose);
+  color: var(--bronze);
 }
 
 /* ═══════════════════════════════════════════════
@@ -1026,7 +1026,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--muted-rose);
+  color: var(--bronze);
 }
 .env-success {
   margin-top: 1.6rem;
@@ -1137,7 +1137,7 @@ form { display: grid; gap: 1.4rem; }
 .form-group textarea::placeholder { color: #8a857a; font-style: italic; }
 .form-group input:focus,
 .form-group select:focus,
-.form-group textarea:focus { border-color: var(--muted-rose); }
+.form-group textarea:focus { border-color: var(--bronze); }
 .form-group select {
   cursor: pointer;
   padding-right: 1.6rem;
@@ -1211,10 +1211,10 @@ form { display: grid; gap: 1.4rem; }
 }
 .session-option input[type="radio"]:checked + .session-label { font-weight: 500; }
 .session-option input[type="radio"]:focus-visible + .session-label {
-  outline: 2px solid var(--muted-rose);
+  outline: 2px solid var(--bronze);
   outline-offset: 3px;
 }
-.session-label:hover::before { border-color: var(--muted-rose); }
+.session-label:hover::before { border-color: var(--bronze); }
 
 /* Validation */
 .field-error {
@@ -1281,7 +1281,7 @@ form { display: grid; gap: 1.4rem; }
   cursor: pointer;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--muted-rose); border-color: var(--muted-rose); }
+.btn-submit:hover { background: var(--bronze); border-color: var(--bronze); }
 .btn-submit:disabled { opacity: 0.6; cursor: default; }
 
 /* Success (in-paper fallback) */
@@ -1314,7 +1314,7 @@ form { display: grid; gap: 1.4rem; }
   line-height: 1.15;
   color: var(--ink);
 }
-.footer-names .footer-amp { color: var(--muted-rose); }
+.footer-names .footer-amp { color: var(--bronze); }
 .footer-date {
   margin-top: 0.5rem;
   font-family: var(--label);
@@ -1385,7 +1385,7 @@ form { display: grid; gap: 1.4rem; }
     background: none;
     color: var(--ink) !important;
     border: 0;
-    border-left: 2px solid var(--muted-rose);
+    border-left: 2px solid var(--bronze);
     border-radius: 0;
     padding: 0 0 0 0.7rem;
   }
