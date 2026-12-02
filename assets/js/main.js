@@ -219,8 +219,8 @@
 
       // Masthead background — a touch more opaque once the page moves
       document.getElementById('nav').style.background = y > 60
-        ? 'rgba(245,241,232,0.97)'
-        : 'rgba(245,241,232,0.90)';
+        ? 'rgba(247,243,235,0.97)'
+        : 'rgba(247,243,235,0.90)';
 
       // Scroll progress bar
       const totalScroll = document.documentElement.scrollHeight - window.innerHeight;

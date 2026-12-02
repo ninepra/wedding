@@ -6,7 +6,7 @@
 
 /* ── The note about having no registry ──────── */
 .registry-note {
-  border-left: 2px solid var(--rose);
+  border-left: 2px solid var(--clay);
   background: var(--paper-2);
   padding: 0.9rem 1.1rem;
   font-size: 1rem;
@@ -44,7 +44,7 @@
 }
 .btn-method:hover {
   border-top-color: var(--muted-rose);
-  box-shadow: 0 10px 26px rgba(32, 43, 37, 0.1);
+  box-shadow: 0 10px 26px rgba(35, 43, 37, 0.1);
 }
 .btn-method:active { transform: scale(0.99); }
 .btn-method-icon { font-size: 1.5rem; line-height: 1; }

@@ -53,7 +53,7 @@ main {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: var(--rose);
+  background: var(--clay);
 }
 
 /* ── Cards ──────────────────────────────────── */
@@ -82,7 +82,7 @@ main {
 .portal-card:hover,
 .portal-card:focus-visible {
   border-top-color: var(--muted-rose);
-  box-shadow: 0 14px 34px rgba(32, 43, 37, 0.12);
+  box-shadow: 0 14px 34px rgba(35, 43, 37, 0.12);
   transform: translateY(-2px);
 }
 .portal-card:active { transform: translateY(0); }

@@ -8,23 +8,24 @@
 ═══════════════════════════════════════════════ */
 
 :root {
-  /* Official wedding palette — Meadow & Earth */
-  --chocolate:  #604234;
-  --forest:     #294537;
-  --sage:       #a8b5ad;
-  --sand:       #d0b7a3;
-  --rose:       #c6aead;
-  /* Accent — a deeper rose for labels, links and the ampersand */
+  /* Dress-code palette, straight off the card */
+  --clay:       #e0a08c;
   --muted-rose: #a47c7e;
+  --apricot:    #f5c79b;
+  --oat:        #dccdb4;
+  --meadow:     #9cb584;
+  --forest:     #294537;
+  --chocolate:  #604234;
+  --lilac:      #cfc1ee;
 
   /* Paper & ink */
-  --paper:      #f5f1e8;
+  --paper:      #f7f3eb;
   --paper-2:    #efe8da;
   --card:       #fcfaf5;
-  --ink:        #202b25;
+  --ink:        #232b25;
   --ink-2:      #4e544b;
-  --rule:       rgba(32, 43, 37, 0.22);
-  --rule-soft:  rgba(32, 43, 37, 0.12);
+  --rule:       rgba(35, 43, 37, 0.22);
+  --rule-soft:  rgba(35, 43, 37, 0.12);
   --error:      #8a2b1e;
 
   /* Type */
@@ -50,7 +51,7 @@ body {
 }
 img { display: block; max-width: 100%; }
 :focus-visible { outline: 2px solid var(--muted-rose); outline-offset: 3px; }
-::selection { background: var(--rose); color: var(--ink); }
+::selection { background: var(--apricot); color: var(--ink); }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; }
 
 /* ── Header ─────────────────────────────────── */
@@ -124,7 +125,7 @@ main {
   position: relative;
   background: var(--card);
   border: 1px solid var(--rule);
-  box-shadow: 0 16px 38px rgba(32, 43, 37, 0.09);
+  box-shadow: 0 16px 38px rgba(35, 43, 37, 0.09);
   max-width: 620px;
   width: 100%;
   padding: clamp(1.8rem, 5vw, 2.8rem);
@@ -137,7 +138,7 @@ main {
   top: 0; bottom: 0;
   left: clamp(1.2rem, 3.5vw, 1.8rem);
   width: 1px;
-  background: var(--rose);
+  background: var(--clay);
 }
 .card-title {
   font-family: var(--display);
@@ -316,7 +317,7 @@ main {
   text-transform: uppercase;
   color: var(--ink-2);
   text-decoration: none;
-  border-bottom: 1px solid var(--rose);
+  border-bottom: 1px solid var(--clay);
   padding-bottom: 2px;
 }
 .link-back:hover { color: var(--ink); border-bottom-color: var(--ink); }
