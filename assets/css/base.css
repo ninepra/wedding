@@ -26,14 +26,14 @@
   --error:      #8a2b1e;
 
   /* Celebration timeline */
-  --afternoon:  var(--forest);
-  --evening:    var(--chocolate);
+  --afternoon:  var(--chocolate);
+  --evening:    var(--forest);
 
   /* RSVP envelope */
   --envelope-body: var(--sand);
   --envelope-flap: var(--rose);
   --envelope-fold: #bfa591;
-  --wax-seal:      var(--chocolate);
+  --wax-seal:      var(--forest);
   --wax-seal-text: var(--paper);
 
   /* Type */
@@ -58,7 +58,7 @@ body {
   flex-direction: column;
 }
 img { display: block; max-width: 100%; }
-:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--chocolate); outline-offset: 3px; }
 ::selection { background: var(--rose); color: var(--ink); }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; color: var(--ink); }
 
@@ -84,7 +84,7 @@ header {
   transition: color 0.2s;
 }
 .header-names a:visited { color: inherit; }
-.header-names a:hover, .header-names a:active { color: var(--forest); }
+.header-names a:hover, .header-names a:active { color: var(--chocolate); }
 .header-sub {
   font-family: var(--label);
   font-size: 0.66rem;
@@ -171,7 +171,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--forest);
+  color: var(--chocolate);
   margin-bottom: 0.9rem;
 }
 
@@ -213,7 +213,7 @@ main {
 .form-group textarea::placeholder { color: #8a857a; font-style: italic; }
 .form-group input:not([type="radio"]):not([type="checkbox"]):focus,
 .form-group textarea:focus,
-.form-group select:focus { border-color: var(--forest); }
+.form-group select:focus { border-color: var(--chocolate); }
 
 /* Long answers sit on ruled paper */
 .form-group textarea {
@@ -247,8 +247,8 @@ main {
   width: 100%;
   min-height: 3.2rem;
   padding: 1rem;
-  background: var(--forest);
-  border: 2px solid var(--forest);
+  background: var(--chocolate);
+  border: 2px solid var(--chocolate);
   border-radius: 2px;
   color: var(--paper);
   font-family: var(--label);
@@ -260,9 +260,9 @@ main {
   margin-top: 0.6rem;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--chocolate); border-color: var(--chocolate); }
+.btn-submit:hover { background: var(--forest); border-color: var(--forest); }
 .btn-submit:disabled { opacity: 0.45; cursor: not-allowed; }
-.btn-submit:disabled:hover { background: var(--forest); border-color: var(--forest); }
+.btn-submit:disabled:hover { background: var(--chocolate); border-color: var(--chocolate); }
 /* "Try again" on the error screens — narrower and centered */
 .btn-retry { max-width: 280px; margin: 1.6rem auto 0; }
 
@@ -313,7 +313,7 @@ main {
   margin-bottom: 1.8rem;
   transition: color 0.2s;
 }
-.btn-back:hover { color: var(--forest); }
+.btn-back:hover { color: var(--chocolate); }
 
 .link-back {
   display: inline-block;
@@ -336,7 +336,7 @@ main {
   display: inline-block;
   width: 34px; height: 34px;
   border: 2px solid var(--rule);
-  border-top-color: var(--forest);
+  border-top-color: var(--chocolate);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   margin-bottom: 1rem;
@@ -353,11 +353,11 @@ main {
   margin-bottom: 0.6rem;
 }
 .success-wrap p, .error-wrap p { color: var(--charcoal); line-height: 1.7; }
-.success-love { margin-top: 0.8rem; font-style: italic; color: var(--forest); }
+.success-love { margin-top: 0.8rem; font-style: italic; color: var(--chocolate); }
 
 /* ── Footer ─────────────────────────────────── */
 footer {
-  border-top: 2px solid var(--forest);
+  border-top: 2px solid var(--chocolate);
   background: var(--paper);
   color: var(--charcoal);
   text-align: center;

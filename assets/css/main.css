@@ -26,14 +26,14 @@
   --error:      #8a2b1e;
 
   /* Celebration timeline */
-  --afternoon:  var(--forest);
-  --evening:    var(--chocolate);
+  --afternoon:  var(--chocolate);
+  --evening:    var(--forest);
 
   /* RSVP envelope */
   --envelope-body: var(--sand);
   --envelope-flap: var(--rose);
   --envelope-fold: #bfa591;
-  --wax-seal:      var(--chocolate);
+  --wax-seal:      var(--forest);
   --wax-seal-text: var(--paper);
 
   /* Type */
@@ -60,7 +60,7 @@ body {
 }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
-:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--chocolate); outline-offset: 3px; }
 ::selection { background: var(--rose); color: var(--ink); }
 
 h1, h2, h3, h4 {
@@ -93,7 +93,7 @@ h1, h2, h3, h4 {
 
 /* Section heading block — hard rule, kicker, title, note */
 .heading {
-  border-top: 2px solid var(--forest);
+  border-top: 2px solid var(--chocolate);
   padding-top: 0.9rem;
   margin-bottom: 2.2rem;
 }
@@ -103,7 +103,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--forest);
+  color: var(--chocolate);
 }
 .section-title {
   font-size: clamp(1.9rem, 5.4vw, 2.7rem);
@@ -151,7 +151,7 @@ h1, h2, h3, h4 {
   position: fixed;
   top: 0; left: 0;
   height: 2px; width: 0%;
-  background: var(--forest);
+  background: var(--chocolate);
   z-index: 2000;
   transition: width 0.12s linear;
   pointer-events: none;
@@ -190,8 +190,8 @@ h1, h2, h3, h4 {
   text-decoration: none;
   transition: color 0.2s;
 }
-.nav-logo:hover { color: var(--forest); }
-.nav-amp { color: var(--forest); }
+.nav-logo:hover { color: var(--chocolate); }
+.nav-amp { color: var(--chocolate); }
 /* The hero already says "Nine & Tom" — the compact mark only appears
    once that title has scrolled out of the way */
 #nav.hero-in-view .nav-logo {
@@ -221,19 +221,19 @@ h1, h2, h3, h4 {
   border-bottom: 2px solid transparent;
   transition: color 0.2s, border-color 0.2s;
 }
-.nav-links a:hover { color: var(--ink); border-bottom-color: var(--forest); }
+.nav-links a:hover { color: var(--ink); border-bottom-color: var(--chocolate); }
 .nav-links .nav-rsvp-cta a {
-  background: var(--forest);
+  background: var(--chocolate);
   color: var(--paper) !important;
-  border: 2px solid var(--forest);
+  border: 2px solid var(--chocolate);
   border-radius: 2px;
   padding: 0.4rem 1.1rem;
   font-weight: 600;
   letter-spacing: 0.08em;
 }
 .nav-links .nav-rsvp-cta a:hover {
-  background: var(--chocolate);
-  border-color: var(--chocolate);
+  background: var(--forest);
+  border-color: var(--forest);
   color: var(--paper) !important;
 }
 
@@ -302,7 +302,7 @@ h1, h2, h3, h4 {
 }
 .couple-names .ampersand {
   font-size: clamp(1.9rem, 10vw, 3.8rem);
-  color: var(--forest);
+  color: var(--chocolate);
   margin: 0 0.08em;
 }
 .dot-sep { color: var(--rose); }
@@ -363,8 +363,8 @@ h1, h2, h3, h4 {
   justify-content: center;
   min-height: 3.2rem;
   width: min(100%, 290px);
-  background: var(--forest);
-  border: 2px solid var(--forest);
+  background: var(--chocolate);
+  border: 2px solid var(--chocolate);
   border-radius: 2px;
   color: var(--paper);
   text-decoration: none;
@@ -375,7 +375,7 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
   transition: background 0.25s, border-color 0.25s;
 }
-.rsvp-button:hover { background: var(--chocolate); border-color: var(--chocolate); }
+.rsvp-button:hover { background: var(--forest); border-color: var(--forest); }
 
 
 .hero-button-grid .rsvp-secondary-btn {
@@ -385,9 +385,9 @@ h1, h2, h3, h4 {
   min-height: 3.2rem;
   width: min(100%, 290px);
   background: transparent;
-  border: 2px solid var(--forest);
+  border: 2px solid var(--chocolate);
   border-radius: 2px;
-  color: var(--forest);
+  color: var(--chocolate);
   font-family: var(--label);
   font-size: 0.78rem;
   font-weight: 600;
@@ -396,7 +396,7 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
   transition: background 0.25s, color 0.25s;
 }
-.rsvp-secondary-btn:hover { background: var(--chocolate); border-color: var(--chocolate); color: var(--paper); }
+.rsvp-secondary-btn:hover { background: var(--forest); border-color: var(--forest); color: var(--paper); }
 
 /* The plate — the photograph, framed and captioned */
 .hero-plate {
@@ -461,7 +461,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--forest);
+  color: var(--chocolate);
 }
 .couple-name-main {
   font-family: var(--display);
@@ -483,7 +483,7 @@ h1, h2, h3, h4 {
   font-size: 0.66rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--forest);
+  color: var(--chocolate);
 }
 .couple-facts { list-style: none; display: grid; gap: 0.55rem; }
 .couple-fact {
@@ -618,7 +618,7 @@ h1, h2, h3, h4 {
   font-size: 0.66rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--forest);
+  color: var(--chocolate);
   opacity: 0;
   transition: opacity 0.8s ease;
 }
@@ -637,7 +637,7 @@ h1, h2, h3, h4 {
   top: 0.8rem;
   bottom: 1.4rem;
   width: 1px;
-  background: linear-gradient(to bottom, var(--forest) 0%, var(--forest) 78%, transparent 100%);
+  background: linear-gradient(to bottom, var(--chocolate) 0%, var(--chocolate) 78%, transparent 100%);
   transform: scaleY(0);
   transform-origin: top center;
   transition: transform 2.2s cubic-bezier(0.25,0.46,0.45,0.94);
@@ -678,7 +678,7 @@ h1, h2, h3, h4 {
   height: 13px;
   border-radius: 50%;
   background: var(--paper);
-  border: 1px solid var(--forest);
+  border: 1px solid var(--chocolate);
   transform: scale(0);
   transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1) 0.16s;
 }
@@ -751,7 +751,7 @@ h1, h2, h3, h4 {
 .dresscode-avoid {
   margin-top: 1rem;
   font-style: italic;
-  color: var(--forest);
+  color: var(--chocolate);
 }
 
 /* ═══════════════════════════════════════════════
@@ -917,9 +917,9 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   gap: 0.5rem;
   padding: 0.8rem 1.8rem;
   background: transparent;
-  border: 2px solid var(--forest);
+  border: 2px solid var(--chocolate);
   border-radius: 2px;
-  color: var(--forest);
+  color: var(--chocolate);
   font-family: var(--label);
   font-size: 0.78rem;
   font-weight: 600;
@@ -928,7 +928,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   text-transform: uppercase;
   transition: background 0.25s, color 0.25s;
 }
-.btn-map:hover { background: var(--chocolate); border-color: var(--chocolate); color: var(--paper); }
+.btn-map:hover { background: var(--forest); border-color: var(--forest); color: var(--paper); }
 
 /* ═══════════════════════════════════════════════
    RSVP — the envelope
@@ -980,7 +980,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   border-radius: 50%;
   background: var(--wax-seal);
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 2px 10px rgba(96, 66, 52,0.35);
+  box-shadow: 0 2px 10px rgba(41, 69, 55,0.35);
   z-index: 4;
   transition: opacity 0.25s ease 0.15s, transform 0.25s ease 0.15s;
 }
@@ -1034,7 +1034,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--forest);
+  color: var(--chocolate);
 }
 .env-success {
   margin-top: 1.6rem;
@@ -1145,7 +1145,7 @@ form { display: grid; gap: 1.4rem; }
 .form-group textarea::placeholder { color: #8a857a; font-style: italic; }
 .form-group input:focus,
 .form-group select:focus,
-.form-group textarea:focus { border-color: var(--forest); }
+.form-group textarea:focus { border-color: var(--chocolate); }
 .form-group select {
   cursor: pointer;
   padding-right: 1.6rem;
@@ -1213,16 +1213,16 @@ form { display: grid; gap: 1.4rem; }
   flex: none;
 }
 .session-option input[type="radio"]:checked + .session-label::before {
-  background: var(--forest);
-  border-color: var(--forest);
+  background: var(--chocolate);
+  border-color: var(--chocolate);
   box-shadow: inset 0 0 0 3px var(--card);
 }
 .session-option input[type="radio"]:checked + .session-label { font-weight: 500; }
 .session-option input[type="radio"]:focus-visible + .session-label {
-  outline: 2px solid var(--forest);
+  outline: 2px solid var(--chocolate);
   outline-offset: 3px;
 }
-.session-label:hover::before { border-color: var(--forest); }
+.session-label:hover::before { border-color: var(--chocolate); }
 
 /* Validation */
 .field-error {
@@ -1250,7 +1250,7 @@ form { display: grid; gap: 1.4rem; }
   transition: color 0.2s, border-color 0.2s;
 }
 .plusone-btn:hover { color: var(--ink); }
-.plusone-btn.active { color: var(--ink); border-bottom-color: var(--forest); font-weight: 500; }
+.plusone-btn.active { color: var(--ink); border-bottom-color: var(--chocolate); font-weight: 500; }
 #plusone-name-wrap { display: none; margin-top: 0.8rem; overflow: hidden; }
 
 /* Sign-off — mirrors the name as it is typed */
@@ -1277,8 +1277,8 @@ form { display: grid; gap: 1.4rem; }
   display: block;
   width: 100%;
   padding: 1rem;
-  background: var(--forest);
-  border: 2px solid var(--forest);
+  background: var(--chocolate);
+  border: 2px solid var(--chocolate);
   border-radius: 2px;
   color: var(--paper);
   font-family: var(--label);
@@ -1289,7 +1289,7 @@ form { display: grid; gap: 1.4rem; }
   cursor: pointer;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--forest); border-color: var(--forest); }
+.btn-submit:hover { background: var(--chocolate); border-color: var(--chocolate); }
 .btn-submit:disabled { opacity: 0.6; cursor: default; }
 
 /* Success (in-paper fallback) */
@@ -1310,7 +1310,7 @@ form { display: grid; gap: 1.4rem; }
    FOOTER
 ═══════════════════════════════════════════════ */
 #footer {
-  border-top: 2px solid var(--forest);
+  border-top: 2px solid var(--chocolate);
   max-width: 760px;
   margin: 0 auto;
   padding: 3.2rem clamp(1.4rem, 5vw, 2.8rem) 3.6rem;
@@ -1322,7 +1322,7 @@ form { display: grid; gap: 1.4rem; }
   line-height: 1.15;
   color: var(--ink);
 }
-.footer-names .footer-amp { color: var(--forest); }
+.footer-names .footer-amp { color: var(--chocolate); }
 .footer-date {
   margin-top: 0.5rem;
   font-family: var(--label);
@@ -1354,8 +1354,8 @@ form { display: grid; gap: 1.4rem; }
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 .footer-contact-email a:hover {
-  color: var(--chocolate);
-  border-color: var(--chocolate);
+  color: var(--forest);
+  border-color: var(--forest);
 }
 .footer-contact-note {
   max-width: 34rem;
@@ -1393,11 +1393,11 @@ form { display: grid; gap: 1.4rem; }
     background: none;
     color: var(--ink) !important;
     border: 0;
-    border-left: 2px solid var(--forest);
+    border-left: 2px solid var(--chocolate);
     border-radius: 0;
     padding: 0 0 0 0.7rem;
   }
-  .nav-links .nav-rsvp-cta a:hover { background: none; color: var(--chocolate) !important; }
+  .nav-links .nav-rsvp-cta a:hover { background: none; color: var(--forest) !important; }
   .nav-lang-item {
     display: flex;
     align-items: center;

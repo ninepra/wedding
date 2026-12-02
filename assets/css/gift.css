@@ -43,7 +43,7 @@
   transition: border-top-color 0.2s, box-shadow 0.25s, transform 0.1s;
 }
 .btn-method:hover {
-  border-top-color: var(--forest);
+  border-top-color: var(--chocolate);
   box-shadow: 0 10px 26px rgba(32,43,37, 0.1);
 }
 .btn-method:active { transform: scale(0.99); }
@@ -77,10 +77,10 @@
   cursor: pointer;
   transition: border-color 0.2s, background 0.2s;
 }
-.slip-upload-area:hover { border-color: var(--forest); background: var(--paper-2); }
+.slip-upload-area:hover { border-color: var(--chocolate); background: var(--paper-2); }
 .slip-upload-area.has-file {
   border-style: solid;
-  border-color: var(--forest);
+  border-color: var(--chocolate);
   background: var(--paper-2);
 }
 .slip-upload-area input[type="file"] { position: absolute; width: 0; height: 0; opacity: 0; }
@@ -95,7 +95,7 @@
   font-family: var(--label);
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--forest);
+  color: var(--chocolate);
   margin-top: 0.4rem;
 }
 
