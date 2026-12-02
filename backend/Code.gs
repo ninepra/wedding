@@ -235,7 +235,7 @@ function sendEditEmail(email, name, token, lang) {
       <p style="color:#565d54;line-height:1.9;">ถ้าอยากแก้ไขข้อมูลอะไรก็ตาม ไม่ว่าจะเป็นเรื่องอาหาร คนมาด้วย หรืออะไรก็ได้ — กดลิงก์ด้านล่างได้เลยนะคะ เก็บอีเมลนี้ไว้ด้วย เพราะเป็นลิงก์ส่วนตัวของคุณ</p>
       <div style="text-align:center;margin:35px 0;">
         <a href="${editUrl}"
-           style="display:inline-block;background:#604234;color:#f5f1e8;padding:14px 36px;
+           style="display:inline-block;background:#294537;color:#f5f1e8;padding:14px 36px;
                   text-decoration:none;font-size:12px;letter-spacing:2px;
                   text-transform:uppercase;font-family:Arial,sans-serif;">
           อัปเดต RSVP ของฉัน
@@ -262,7 +262,7 @@ function sendEditEmail(email, name, token, lang) {
       <p style="color:#565d54;line-height:1.8;">If anything changes between now and then — plus one, dietary needs, anything at all — just use the button below to update your RSVP. Hang onto this email, it's your personal link and always yours to use.</p>
       <div style="text-align:center;margin:35px 0;">
         <a href="${editUrl}"
-           style="display:inline-block;background:#604234;color:#f5f1e8;padding:14px 36px;
+           style="display:inline-block;background:#294537;color:#f5f1e8;padding:14px 36px;
                   text-decoration:none;font-size:12px;letter-spacing:3px;
                   text-transform:uppercase;font-family:Arial,sans-serif;">
           Update My RSVP

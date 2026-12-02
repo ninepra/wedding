@@ -11,7 +11,7 @@
   padding: 0.9rem 1.1rem;
   font-size: 1rem;
   line-height: 1.7;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-bottom: 2rem;
 }
 
@@ -43,8 +43,8 @@
   transition: border-top-color 0.2s, box-shadow 0.25s, transform 0.1s;
 }
 .btn-method:hover {
-  border-top-color: var(--chocolate);
-  box-shadow: 0 10px 26px rgba(32,43,37, 0.1);
+  border-top-color: var(--muted-rose);
+  box-shadow: 0 10px 26px rgba(32, 43, 37, 0.1);
 }
 .btn-method:active { transform: scale(0.99); }
 .btn-method-icon { font-size: 1.5rem; line-height: 1; }
@@ -70,17 +70,17 @@
 
 /* ── Transfer slip upload ───────────────────── */
 .slip-upload-area {
-  border: 1px dashed var(--charcoal);
+  border: 1px dashed var(--ink-2);
   background: transparent;
   padding: 1.6rem 1.2rem;
   text-align: center;
   cursor: pointer;
   transition: border-color 0.2s, background 0.2s;
 }
-.slip-upload-area:hover { border-color: var(--chocolate); background: var(--paper-2); }
+.slip-upload-area:hover { border-color: var(--muted-rose); background: var(--paper-2); }
 .slip-upload-area.has-file {
   border-style: solid;
-  border-color: var(--chocolate);
+  border-color: var(--forest);
   background: var(--paper-2);
 }
 .slip-upload-area input[type="file"] { position: absolute; width: 0; height: 0; opacity: 0; }
@@ -89,13 +89,13 @@
   font-family: var(--label);
   font-size: 0.74rem;
   line-height: 1.6;
-  color: var(--charcoal);
+  color: var(--ink-2);
 }
 .slip-name {
   font-family: var(--label);
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--chocolate);
+  color: var(--forest);
   margin-top: 0.4rem;
 }
 

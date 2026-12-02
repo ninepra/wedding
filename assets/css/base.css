@@ -14,27 +14,18 @@
   --sage:       #a8b5ad;
   --sand:       #d0b7a3;
   --rose:       #c6aead;
+  /* Accent — a deeper rose for labels, links and the ampersand */
+  --muted-rose: #a47c7e;
 
-  /* Supporting editorial neutrals */
+  /* Paper & ink */
   --paper:      #f5f1e8;
-  --paper-2:    #ece6d9;
-  --card:       #fbf9f3;
+  --paper-2:    #efe8da;
+  --card:       #fcfaf5;
   --ink:        #202b25;
-  --charcoal:   #565d54;
-  --rule:       var(--sand);
-  --rule-soft:  rgba(208, 183, 163, 0.55);
+  --ink-2:      #4e544b;
+  --rule:       rgba(32, 43, 37, 0.22);
+  --rule-soft:  rgba(32, 43, 37, 0.12);
   --error:      #8a2b1e;
-
-  /* Celebration timeline */
-  --afternoon:  var(--chocolate);
-  --evening:    var(--forest);
-
-  /* RSVP envelope */
-  --envelope-body: var(--sand);
-  --envelope-flap: var(--rose);
-  --envelope-fold: #bfa591;
-  --wax-seal:      var(--forest);
-  --wax-seal-text: var(--paper);
 
   /* Type */
   --display: 'Gloock', 'Cormorant Garamond', Georgia, serif;
@@ -48,7 +39,7 @@
 html { scroll-behavior: smooth; }
 body {
   background: var(--paper);
-  color: var(--charcoal);
+  color: var(--ink);
   font-family: var(--body);
   font-size: 1.06rem;
   line-height: 1.75;
@@ -58,9 +49,9 @@ body {
   flex-direction: column;
 }
 img { display: block; max-width: 100%; }
-:focus-visible { outline: 2px solid var(--chocolate); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--muted-rose); outline-offset: 3px; }
 ::selection { background: var(--rose); color: var(--ink); }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; color: var(--ink); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; }
 
 /* ── Header ─────────────────────────────────── */
 header {
@@ -84,14 +75,14 @@ header {
   transition: color 0.2s;
 }
 .header-names a:visited { color: inherit; }
-.header-names a:hover, .header-names a:active { color: var(--chocolate); }
+.header-names a:hover, .header-names a:active { color: var(--muted-rose); }
 .header-sub {
   font-family: var(--label);
   font-size: 0.66rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-top: 4px;
 }
 
@@ -112,7 +103,7 @@ header {
   font-family: var(--label);
   font-size: 0.72rem;
   font-weight: 500;
-  color: var(--charcoal);
+  color: var(--ink-2);
   cursor: pointer;
   padding: 0 0 2px;
   transition: color 0.2s, border-color 0.2s;
@@ -133,7 +124,7 @@ main {
   position: relative;
   background: var(--card);
   border: 1px solid var(--rule);
-  box-shadow: 0 16px 38px rgba(32,43,37, 0.09);
+  box-shadow: 0 16px 38px rgba(32, 43, 37, 0.09);
   max-width: 620px;
   width: 100%;
   padding: clamp(1.8rem, 5vw, 2.8rem);
@@ -157,7 +148,7 @@ main {
 .card-sub {
   font-size: 1rem;
   font-style: italic;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-bottom: 1.6rem;
 }
 .divider {
@@ -171,7 +162,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--chocolate);
+  color: var(--muted-rose);
   margin-bottom: 0.9rem;
 }
 
@@ -187,7 +178,7 @@ main {
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.08em;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-bottom: 0.25rem;
 }
 /* Radios and checkboxes keep their native rendering — everything else
@@ -201,7 +192,7 @@ main {
   font-family: var(--body);
   font-size: 1.05rem;
   border: 0;
-  border-bottom: 1px solid var(--charcoal);
+  border-bottom: 1px solid var(--ink-2);
   border-radius: 0;
   padding: 0.35rem 0;
   outline: none;
@@ -213,7 +204,7 @@ main {
 .form-group textarea::placeholder { color: #8a857a; font-style: italic; }
 .form-group input:not([type="radio"]):not([type="checkbox"]):focus,
 .form-group textarea:focus,
-.form-group select:focus { border-color: var(--chocolate); }
+.form-group select:focus { border-color: var(--muted-rose); }
 
 /* Long answers sit on ruled paper */
 .form-group textarea {
@@ -247,8 +238,8 @@ main {
   width: 100%;
   min-height: 3.2rem;
   padding: 1rem;
-  background: var(--chocolate);
-  border: 2px solid var(--chocolate);
+  background: var(--ink);
+  border: 2px solid var(--ink);
   border-radius: 2px;
   color: var(--paper);
   font-family: var(--label);
@@ -260,9 +251,9 @@ main {
   margin-top: 0.6rem;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--forest); border-color: var(--forest); }
+.btn-submit:hover { background: var(--chocolate); border-color: var(--chocolate); }
 .btn-submit:disabled { opacity: 0.45; cursor: not-allowed; }
-.btn-submit:disabled:hover { background: var(--chocolate); border-color: var(--chocolate); }
+.btn-submit:disabled:hover { background: var(--ink); border-color: var(--ink); }
 /* "Try again" on the error screens — narrower and centered */
 .btn-retry { max-width: 280px; margin: 1.6rem auto 0; }
 
@@ -302,7 +293,7 @@ main {
   gap: 0.35rem;
   background: none;
   border: 0;
-  color: var(--charcoal);
+  color: var(--ink-2);
   font-family: var(--label);
   font-size: 0.74rem;
   font-weight: 500;
@@ -313,7 +304,7 @@ main {
   margin-bottom: 1.8rem;
   transition: color 0.2s;
 }
-.btn-back:hover { color: var(--chocolate); }
+.btn-back:hover { color: var(--muted-rose); }
 
 .link-back {
   display: inline-block;
@@ -323,7 +314,7 @@ main {
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--charcoal);
+  color: var(--ink-2);
   text-decoration: none;
   border-bottom: 1px solid var(--rose);
   padding-bottom: 2px;
@@ -336,13 +327,13 @@ main {
   display: inline-block;
   width: 34px; height: 34px;
   border: 2px solid var(--rule);
-  border-top-color: var(--chocolate);
+  border-top-color: var(--muted-rose);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   margin-bottom: 1rem;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
-.state-note { font-size: 1rem; color: var(--charcoal); }
+.state-note { font-size: 1rem; color: var(--ink-2); }
 
 .success-wrap, .error-wrap { text-align: center; padding: 0.6rem 0; }
 .success-icon, .error-icon { font-size: 2.2rem; margin-bottom: 0.9rem; }
@@ -352,14 +343,14 @@ main {
   font-weight: 400;
   margin-bottom: 0.6rem;
 }
-.success-wrap p, .error-wrap p { color: var(--charcoal); line-height: 1.7; }
-.success-love { margin-top: 0.8rem; font-style: italic; color: var(--chocolate); }
+.success-wrap p, .error-wrap p { color: var(--ink-2); line-height: 1.7; }
+.success-love { margin-top: 0.8rem; font-style: italic; color: var(--muted-rose); }
 
 /* ── Footer ─────────────────────────────────── */
 footer {
-  border-top: 2px solid var(--chocolate);
+  border-top: 2px solid var(--ink);
   background: var(--paper);
-  color: var(--charcoal);
+  color: var(--ink-2);
   text-align: center;
   padding: 1.8rem 20px;
   font-family: var(--label);

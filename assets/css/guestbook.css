@@ -13,7 +13,7 @@
   padding: 0.8rem 1rem;
   background: transparent;
   border: 1px solid var(--rule);
-  color: var(--charcoal);
+  color: var(--ink-2);
   font-family: var(--label);
   font-size: 0.78rem;
   font-weight: 500;
@@ -22,7 +22,7 @@
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .tab-btn:first-child { border-right: none; }
-.tab-btn:hover:not(.active) { color: var(--ink); border-color: var(--charcoal); }
+.tab-btn:hover:not(.active) { color: var(--ink); border-color: var(--ink-2); }
 .tab-btn.active {
   background: var(--ink);
   border-color: var(--ink);
@@ -35,7 +35,7 @@
   text-align: center;
   font-size: 1rem;
   font-style: italic;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-bottom: 0.6rem;
   min-height: 1.4rem;
 }
@@ -49,7 +49,7 @@
   margin-bottom: 1.2rem;
   min-height: 2.6rem;
 }
-.voice-timer.recording { color: var(--forest); }
+.voice-timer.recording { color: var(--chocolate); }
 
 .record-btn {
   display: flex;
@@ -64,16 +64,16 @@
   cursor: pointer;
   transition: background 0.2s, border-color 0.2s, transform 0.1s;
 }
-.record-btn:hover { background: var(--forest); border-color: var(--forest); }
+.record-btn:hover { background: var(--chocolate); border-color: var(--chocolate); }
 .record-btn:active { transform: scale(0.96); }
 .record-btn.recording {
-  background: var(--forest);
-  border-color: var(--forest);
+  background: var(--chocolate);
+  border-color: var(--chocolate);
   animation: pulse 1.8s ease-in-out infinite;
 }
 @keyframes pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(41, 69, 55, 0.3); }
-  50%      { box-shadow: 0 0 0 12px rgba(41, 69, 55, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(96, 66, 52, 0.3); }
+  50%      { box-shadow: 0 0 0 12px rgba(96, 66, 52, 0); }
 }
 .record-btn-icon { font-size: 1.7rem; line-height: 1; }
 
@@ -83,22 +83,22 @@ audio { width: 100%; margin-bottom: 0.7rem; }
 
 .fallback-notice {
   display: none;
-  border-left: 2px solid var(--chocolate);
+  border-left: 2px solid var(--muted-rose);
   background: var(--paper-2);
   padding: 0.9rem 1.1rem;
   font-size: 0.98rem;
   line-height: 1.7;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-bottom: 1.2rem;
 }
 
 /* The written note is the centerpiece — give it the ruled letter treatment */
-#m-text { min-height: 150px; border-color: var(--charcoal); }
+#m-text { min-height: 150px; border-color: var(--ink-2); }
 
 .form-note {
   font-size: 0.98rem;
   font-style: italic;
-  color: var(--charcoal);
+  color: var(--ink-2);
   text-align: center;
   margin-top: 1.4rem;
 }

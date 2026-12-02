@@ -19,7 +19,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--chocolate);
+  color: var(--muted-rose);
   margin-bottom: 0.6rem;
 }
 .portal-title {
@@ -31,7 +31,7 @@ main {
 .portal-subtitle {
   font-size: 1.05rem;
   font-style: italic;
-  color: var(--charcoal);
+  color: var(--ink-2);
   line-height: 1.7;
 }
 
@@ -81,8 +81,8 @@ main {
 }
 .portal-card:hover,
 .portal-card:focus-visible {
-  border-top-color: var(--chocolate);
-  box-shadow: 0 14px 34px rgba(32,43,37, 0.12);
+  border-top-color: var(--muted-rose);
+  box-shadow: 0 14px 34px rgba(32, 43, 37, 0.12);
   transform: translateY(-2px);
 }
 .portal-card:active { transform: translateY(0); }
@@ -98,14 +98,14 @@ main {
 .card-desc {
   font-size: 0.98rem;
   line-height: 1.6;
-  color: var(--charcoal);
+  color: var(--ink-2);
 }
 .card-arrow {
   margin-top: 0.9rem;
   font-family: var(--label);
   font-size: 1.6rem;
   line-height: 1;
-  color: var(--chocolate);
+  color: var(--muted-rose);
   transition: transform 0.2s;
 }
 .portal-card:hover .card-arrow { transform: translateX(4px); }

@@ -6,7 +6,7 @@
 
 /* ── File picker ────────────────────────────── */
 .file-zone {
-  border: 1px dashed var(--charcoal);
+  border: 1px dashed var(--ink-2);
   background: transparent;
   padding: 1.8rem 1.2rem;
   text-align: center;
@@ -15,8 +15,8 @@
   transition: border-color 0.2s, background 0.2s;
 }
 .file-zone:hover,
-.file-zone.dragover { border-color: var(--chocolate); background: var(--paper-2); }
-.file-zone.has-files { border-style: solid; border-color: var(--chocolate); }
+.file-zone.dragover { border-color: var(--muted-rose); background: var(--paper-2); }
+.file-zone.has-files { border-style: solid; border-color: var(--forest); }
 .file-zone input[type="file"] { position: absolute; width: 0; height: 0; opacity: 0; }
 .file-zone-icon { font-size: 1.7rem; line-height: 1; margin-bottom: 0.5rem; }
 .file-zone-label {
@@ -31,7 +31,7 @@
   font-family: var(--label);
   font-size: 0.72rem;
   line-height: 1.7;
-  color: var(--charcoal);
+  color: var(--ink-2);
 }
 
 /* ── Chosen files ───────────────────────────── */
@@ -72,16 +72,16 @@
 .file-status {
   font-family: var(--label);
   font-size: 0.7rem;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-top: 1px;
 }
 .file-status.error { color: var(--error); }
-.file-status.ok { color: var(--chocolate); }
+.file-status.ok { color: var(--forest); }
 .file-remove {
   flex-shrink: 0;
   background: none;
   border: 0;
-  color: var(--charcoal);
+  color: var(--ink-2);
   font-size: 1rem;
   padding: 4px;
   cursor: pointer;
@@ -95,7 +95,7 @@
   font-family: var(--label);
   font-size: 0.76rem;
   letter-spacing: 0.06em;
-  color: var(--charcoal);
+  color: var(--ink-2);
   margin-bottom: 0.6rem;
 }
 
