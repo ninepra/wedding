@@ -34,7 +34,7 @@
   width: 0.95rem;
   height: 0.95rem;
   margin-top: 0.45rem;
-  accent-color: var(--forest);
+  accent-color: var(--eucalyptus);
 }
 .radio-card-label {
   display: block;
@@ -52,9 +52,9 @@
 .radio-grid .radio-card:hover .radio-card-label { color: var(--terracotta); }
 .radio-grid .radio-card.selected {
   border-bottom-style: solid;
-  border-bottom-color: var(--forest);
+  border-bottom-color: var(--eucalyptus);
 }
-.radio-grid .radio-card.selected .radio-card-label { color: var(--forest); }
+.radio-grid .radio-card.selected .radio-card-label { color: var(--eucalyptus); }
 
 /* ── Plus one ───────────────────────────────── */
 .plusone-toggle { display: flex; gap: 1.4rem; margin-bottom: 0.4rem; }
@@ -70,7 +70,7 @@
   transition: color 0.2s, border-color 0.2s;
 }
 .toggle-btn:hover { color: var(--ink); }
-.toggle-btn.active { color: var(--ink); border-bottom-color: var(--forest); font-weight: 500; }
+.toggle-btn.active { color: var(--ink); border-bottom-color: var(--eucalyptus); font-weight: 500; }
 .plusone-name-wrap {
   overflow: hidden;
   max-height: 0;

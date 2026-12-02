@@ -8,15 +8,13 @@
 ═══════════════════════════════════════════════ */
 
 :root {
-  /* Dress-code palette, straight off the card */
-  --clay:       #e0a08c;
-  --terracotta: #c2674a;
-  --apricot:    #f5c79b;
-  --oat:        #dccdb4;
-  --meadow:     #9cb584;
-  --forest:     #2e4034;
-  --oxblood:    #5c241e;
-  --lilac:      #cfc1ee;
+  /* Dress-code palette — blush, sand, terracotta, mist, eucalyptus */
+  --blush:      #ddad97;
+  --sand:       #d0b7a3;
+  --terracotta: #976542;
+  --mist:       #bacccc;
+  --eucalyptus: #5d6d62;
+  --umber:      #6b4530;
 
   /* Paper & ink */
   --paper:      #f7f3eb;
@@ -51,7 +49,7 @@ body {
 }
 img { display: block; max-width: 100%; }
 :focus-visible { outline: 2px solid var(--terracotta); outline-offset: 3px; }
-::selection { background: var(--apricot); color: var(--ink); }
+::selection { background: var(--mist); color: var(--ink); }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; }
 
 /* ── Header ─────────────────────────────────── */
@@ -138,7 +136,7 @@ main {
   top: 0; bottom: 0;
   left: clamp(1.2rem, 3.5vw, 1.8rem);
   width: 1px;
-  background: var(--clay);
+  background: var(--blush);
 }
 .card-title {
   font-family: var(--display);
@@ -252,7 +250,7 @@ main {
   margin-top: 0.6rem;
   transition: background 0.25s, border-color 0.25s;
 }
-.btn-submit:hover { background: var(--oxblood); border-color: var(--oxblood); }
+.btn-submit:hover { background: var(--umber); border-color: var(--umber); }
 .btn-submit:disabled { opacity: 0.45; cursor: not-allowed; }
 .btn-submit:disabled:hover { background: var(--ink); border-color: var(--ink); }
 /* "Try again" on the error screens — narrower and centered */
@@ -317,7 +315,7 @@ main {
   text-transform: uppercase;
   color: var(--ink-2);
   text-decoration: none;
-  border-bottom: 1px solid var(--clay);
+  border-bottom: 1px solid var(--blush);
   padding-bottom: 2px;
 }
 .link-back:hover { color: var(--ink); border-bottom-color: var(--ink); }

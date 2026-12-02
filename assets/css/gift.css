@@ -6,7 +6,7 @@
 
 /* ── The note about having no registry ──────── */
 .registry-note {
-  border-left: 2px solid var(--clay);
+  border-left: 2px solid var(--blush);
   background: var(--paper-2);
   padding: 0.9rem 1.1rem;
   font-size: 1rem;
@@ -80,7 +80,7 @@
 .slip-upload-area:hover { border-color: var(--terracotta); background: var(--paper-2); }
 .slip-upload-area.has-file {
   border-style: solid;
-  border-color: var(--forest);
+  border-color: var(--eucalyptus);
   background: var(--paper-2);
 }
 .slip-upload-area input[type="file"] { position: absolute; width: 0; height: 0; opacity: 0; }
@@ -95,7 +95,7 @@
   font-family: var(--label);
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--forest);
+  color: var(--eucalyptus);
   margin-top: 0.4rem;
 }
 

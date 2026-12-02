@@ -8,15 +8,13 @@
    PALETTE & TOKENS
 ═══════════════════════════════════════════════ */
 :root {
-  /* Dress-code palette, straight off the card */
-  --clay:       #e0a08c;
-  --terracotta: #c2674a;
-  --apricot:    #f5c79b;
-  --oat:        #dccdb4;
-  --meadow:     #9cb584;
-  --forest:     #2e4034;
-  --oxblood:    #5c241e;
-  --lilac:      #cfc1ee;
+  /* Dress-code palette — blush, sand, terracotta, mist, eucalyptus */
+  --blush:      #ddad97;
+  --sand:       #d0b7a3;
+  --terracotta: #976542;
+  --mist:       #bacccc;
+  --eucalyptus: #5d6d62;
+  --umber:      #6b4530;
 
   /* Paper & ink */
   --paper:      #f7f3eb;
@@ -53,7 +51,7 @@ body {
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--terracotta); outline-offset: 3px; }
-::selection { background: var(--apricot); color: var(--ink); }
+::selection { background: var(--mist); color: var(--ink); }
 
 h1, h2, h3, h4 {
   font-family: var(--display);
@@ -78,7 +76,7 @@ h1, h2, h3, h4 {
   top: 0; bottom: 0;
   left: clamp(0.6rem, 2.4vw, 1.3rem);
   width: 1px;
-  background: var(--clay);
+  background: var(--blush);
 }
 .section { padding-top: clamp(3.2rem, 7vw, 4.8rem); padding-bottom: clamp(3.2rem, 7vw, 4.8rem); }
 
@@ -296,7 +294,7 @@ h1, h2, h3, h4 {
   color: var(--terracotta);
   margin: 0 0.08em;
 }
-.dot-sep { color: var(--clay); }
+.dot-sep { color: var(--blush); }
 
 .hero-meta { margin-top: 1.7rem; }
 .date {
@@ -387,7 +385,7 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
   transition: background 0.25s, color 0.25s;
 }
-.rsvp-secondary-btn:hover { background: var(--oxblood); border-color: var(--oxblood); color: var(--paper); }
+.rsvp-secondary-btn:hover { background: var(--umber); border-color: var(--umber); color: var(--paper); }
 
 /* The plate — the photograph, framed and captioned */
 .hero-plate {
@@ -639,7 +637,7 @@ h1, h2, h3, h4 {
   display: inline-flex;
   align-items: baseline;
   gap: 0.7rem;
-  background: var(--forest);
+  background: var(--eucalyptus);
   color: var(--paper);
   padding: 0.35rem 1rem;
   margin-bottom: 1.1rem;
@@ -649,7 +647,7 @@ h1, h2, h3, h4 {
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
-.tl-part.evening { background: var(--oxblood); margin-top: 2.4rem; }
+.tl-part.evening { background: var(--umber); margin-top: 2.4rem; }
 .tl-part-time { letter-spacing: 0.1em; opacity: 0.8; }
 
 .tl-moment {
@@ -714,7 +712,7 @@ h1, h2, h3, h4 {
 
 .swatch-strip {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 0.5rem;
 }
 .swatch-dot {
@@ -919,7 +917,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   text-transform: uppercase;
   transition: background 0.25s, color 0.25s;
 }
-.btn-map:hover { background: var(--oxblood); border-color: var(--oxblood); color: var(--paper); }
+.btn-map:hover { background: var(--umber); border-color: var(--umber); color: var(--paper); }
 
 /* ═══════════════════════════════════════════════
    RSVP — the envelope
@@ -952,7 +950,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
 }
 .env-body {
   position: absolute; inset: 0;
-  background: var(--oat);
+  background: var(--sand);
   border: 1px solid rgba(35,43,37,0.18);
   overflow: hidden;
 }
@@ -969,9 +967,9 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   transform: translate(-50%, -50%);
   width: 52px; height: 52px;
   border-radius: 50%;
-  background: var(--oxblood);
+  background: var(--umber);
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 2px 10px rgba(92,36,30,0.35);
+  box-shadow: 0 2px 10px rgba(107,69,48,0.35);
   z-index: 4;
   transition: opacity 0.25s ease 0.15s, transform 0.25s ease 0.15s;
 }
@@ -992,7 +990,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   top: -1px; left: -1px; right: -1px;
   height: 58%;
   clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
-  background: var(--clay);
+  background: var(--blush);
   transform-origin: top center;
   transform-style: preserve-3d;
   transition: transform 0.72s cubic-bezier(0.4, 0, 0.2, 1);
@@ -1096,7 +1094,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
   top: 0; bottom: 0;
   left: clamp(1.1rem, 3.5vw, 1.7rem);
   width: 1px;
-  background: var(--clay);
+  background: var(--blush);
 }
 .salute {
   font-family: var(--display);
@@ -1204,8 +1202,8 @@ form { display: grid; gap: 1.4rem; }
   flex: none;
 }
 .session-option input[type="radio"]:checked + .session-label::before {
-  background: var(--forest);
-  border-color: var(--forest);
+  background: var(--eucalyptus);
+  border-color: var(--eucalyptus);
   box-shadow: inset 0 0 0 3px var(--card);
 }
 .session-option input[type="radio"]:checked + .session-label { font-weight: 500; }
@@ -1241,7 +1239,7 @@ form { display: grid; gap: 1.4rem; }
   transition: color 0.2s, border-color 0.2s;
 }
 .plusone-btn:hover { color: var(--ink); }
-.plusone-btn.active { color: var(--ink); border-bottom-color: var(--forest); font-weight: 500; }
+.plusone-btn.active { color: var(--ink); border-bottom-color: var(--eucalyptus); font-weight: 500; }
 #plusone-name-wrap { display: none; margin-top: 0.8rem; overflow: hidden; }
 
 /* Sign-off — mirrors the name as it is typed */
@@ -1323,7 +1321,7 @@ form { display: grid; gap: 1.4rem; }
   text-transform: uppercase;
   color: var(--ink-2);
 }
-.footer-line { width: 54px; height: 1px; background: var(--clay); margin: 1.5rem auto; }
+.footer-line { width: 54px; height: 1px; background: var(--blush); margin: 1.5rem auto; }
 
 .footer-contact-label {
   font-family: var(--label);
@@ -1340,13 +1338,13 @@ form { display: grid; gap: 1.4rem; }
 .footer-contact-email a {
   color: var(--ink);
   text-decoration: none;
-  border-bottom: 1px solid var(--clay);
+  border-bottom: 1px solid var(--blush);
   padding-bottom: 1px;
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 .footer-contact-email a:hover {
-  color: var(--oxblood);
-  border-color: var(--oxblood);
+  color: var(--umber);
+  border-color: var(--umber);
 }
 .footer-contact-note {
   max-width: 34rem;
@@ -1388,7 +1386,7 @@ form { display: grid; gap: 1.4rem; }
     border-radius: 0;
     padding: 0 0 0 0.7rem;
   }
-  .nav-links .nav-rsvp-cta a:hover { background: none; color: var(--oxblood) !important; }
+  .nav-links .nav-rsvp-cta a:hover { background: none; color: var(--umber) !important; }
   .nav-lang-item {
     display: flex;
     align-items: center;
@@ -1410,7 +1408,7 @@ form { display: grid; gap: 1.4rem; }
   body { font-size: 1.06rem; }
   .couple-flipper { min-height: 400px; }
   .journey-deck-area { gap: 0.3rem; }
-  .swatch-strip { grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+  .swatch-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
   .swatch-name { font-size: 0.58rem; letter-spacing: 0.05em; }
 }
 
