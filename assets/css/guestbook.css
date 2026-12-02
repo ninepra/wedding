@@ -83,7 +83,7 @@ audio { width: 100%; margin-bottom: 0.7rem; }
 
 .fallback-notice {
   display: none;
-  border-left: 2px solid var(--bronze);
+  border-left: 2px solid var(--muted-rose);
   background: var(--paper-2);
   padding: 0.9rem 1.1rem;
   font-size: 0.98rem;
