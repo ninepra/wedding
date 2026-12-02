@@ -1,18 +1,18 @@
 /* ═══════════════════════════════════════════════
    NINE & TOM — editorial stationery
    Type, palette and rules taken from the printed
-   invitation ("Meadow & Earth").
+   invitation ("Editorial Meadow").
 ═══════════════════════════════════════════════ */
 
 /* ═══════════════════════════════════════════════
    PALETTE & TOKENS
 ═══════════════════════════════════════════════ */
 :root {
-  /* Dress-code palette — chocolate, forest, olive, taupe, rose */
+  /* Dress-code palette — chocolate, forest, sage, sand, rose */
   --chocolate:  #392820;
   --forest:     #294537;
-  --olive:      #77796a;
-  --taupe:      #a68d7b;
+  --sage:      #a8b5ad;
+  --sand:      #d0b7a3;
   --rose:       #c6aead;
 
   /* Paper & ink */
@@ -949,7 +949,7 @@ body.map-zoom-open #nav { opacity: 0; pointer-events: none; }
 }
 .env-body {
   position: absolute; inset: 0;
-  background: var(--taupe);
+  background: var(--sand);
   border: 1px solid rgba(35,43,37,0.18);
   overflow: hidden;
 }

@@ -8,11 +8,11 @@
 ═══════════════════════════════════════════════ */
 
 :root {
-  /* Dress-code palette — chocolate, forest, olive, taupe, rose */
+  /* Dress-code palette — chocolate, forest, sage, sand, rose */
   --chocolate:  #392820;
   --forest:     #294537;
-  --olive:      #77796a;
-  --taupe:      #a68d7b;
+  --sage:      #a8b5ad;
+  --sand:      #d0b7a3;
   --rose:       #c6aead;
 
   /* Paper & ink */

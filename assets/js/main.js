@@ -6,7 +6,7 @@
     (function () {
       const container = document.getElementById('petals-container');
       if (!container) return;
-      const colors = ['#c6aead', '#294537', '#77796a', '#a68d7b', '#392820', '#ddd0cc'];
+      const colors = ['#c6aead', '#294537', '#a8b5ad', '#d0b7a3', '#392820', '#ddd0cc'];
       const count  = 28;
 
       for (let i = 0; i < count; i++) {
