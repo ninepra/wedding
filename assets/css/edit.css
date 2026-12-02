@@ -12,7 +12,7 @@
   margin-bottom: 1.3rem;
 }
 .form-group input:not([type="radio"]):disabled {
-  color: var(--ink-2);
+  color: var(--charcoal);
   border-bottom-style: dashed;
   cursor: not-allowed;
 }
@@ -46,7 +46,7 @@
 .radio-card-desc {
   display: block;
   font-size: 0.98rem;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-top: 1px;
 }
 .radio-grid .radio-card:hover .radio-card-label { color: var(--forest); }
@@ -62,7 +62,7 @@
   background: none;
   border: 0;
   border-bottom: 2px solid transparent;
-  color: var(--ink-2);
+  color: var(--charcoal);
   font-family: var(--body);
   font-size: 1.02rem;
   cursor: pointer;
@@ -79,13 +79,13 @@
 .plusone-name-wrap.open { max-height: 90px; }
 
 /* ── Blessing ───────────────────────────────── */
-.blessing-group textarea { min-height: 150px; border-color: var(--ink-2); }
+.blessing-group textarea { min-height: 150px; border-color: var(--charcoal); }
 .blessing-label-icon { color: var(--forest); }
 
 .form-note {
   font-size: 0.98rem;
   font-style: italic;
-  color: var(--ink-2);
+  color: var(--charcoal);
   text-align: center;
   margin-top: 1.2rem;
 }

@@ -31,7 +31,7 @@ main {
 .portal-subtitle {
   font-size: 1.05rem;
   font-style: italic;
-  color: var(--ink-2);
+  color: var(--charcoal);
   line-height: 1.7;
 }
 
@@ -82,7 +82,7 @@ main {
 .portal-card:hover,
 .portal-card:focus-visible {
   border-top-color: var(--forest);
-  box-shadow: 0 14px 34px rgba(35, 43, 37, 0.12);
+  box-shadow: 0 14px 34px rgba(32,43,37, 0.12);
   transform: translateY(-2px);
 }
 .portal-card:active { transform: translateY(0); }
@@ -98,7 +98,7 @@ main {
 .card-desc {
   font-size: 0.98rem;
   line-height: 1.6;
-  color: var(--ink-2);
+  color: var(--charcoal);
 }
 .card-arrow {
   margin-top: 0.9rem;

@@ -8,22 +8,33 @@
 ═══════════════════════════════════════════════ */
 
 :root {
-  /* Dress-code palette — chocolate, forest, sage, sand, rose */
-  --chocolate:  #392820;
+  /* Official wedding palette — Meadow & Earth */
+  --chocolate:  #604234;
   --forest:     #294537;
-  --sage:      #a8b5ad;
-  --sand:      #d0b7a3;
+  --sage:       #a8b5ad;
+  --sand:       #d0b7a3;
   --rose:       #c6aead;
 
-  /* Paper & ink */
-  --paper:      #f7f3eb;
-  --paper-2:    #efe8da;
-  --card:       #fcfaf5;
-  --ink:        #232b25;
-  --ink-2:      #4e544b;
-  --rule:       rgba(35, 43, 37, 0.22);
-  --rule-soft:  rgba(35, 43, 37, 0.12);
+  /* Supporting editorial neutrals */
+  --paper:      #f5f1e8;
+  --paper-2:    #ece6d9;
+  --card:       #fbf9f3;
+  --ink:        #202b25;
+  --charcoal:   #565d54;
+  --rule:       var(--sand);
+  --rule-soft:  rgba(208, 183, 163, 0.55);
   --error:      #8a2b1e;
+
+  /* Celebration timeline */
+  --afternoon:  var(--forest);
+  --evening:    var(--chocolate);
+
+  /* RSVP envelope */
+  --envelope-body: var(--sand);
+  --envelope-flap: var(--rose);
+  --envelope-fold: #bfa591;
+  --wax-seal:      var(--chocolate);
+  --wax-seal-text: var(--paper);
 
   /* Type */
   --display: 'Gloock', 'Cormorant Garamond', Georgia, serif;
@@ -37,7 +48,7 @@
 html { scroll-behavior: smooth; }
 body {
   background: var(--paper);
-  color: var(--ink);
+  color: var(--charcoal);
   font-family: var(--body);
   font-size: 1.06rem;
   line-height: 1.75;
@@ -49,7 +60,7 @@ body {
 img { display: block; max-width: 100%; }
 :focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
 ::selection { background: var(--rose); color: var(--ink); }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.18; color: var(--ink); }
 
 /* ── Header ─────────────────────────────────── */
 header {
@@ -80,7 +91,7 @@ header {
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-top: 4px;
 }
 
@@ -101,7 +112,7 @@ header {
   font-family: var(--label);
   font-size: 0.72rem;
   font-weight: 500;
-  color: var(--ink-2);
+  color: var(--charcoal);
   cursor: pointer;
   padding: 0 0 2px;
   transition: color 0.2s, border-color 0.2s;
@@ -122,7 +133,7 @@ main {
   position: relative;
   background: var(--card);
   border: 1px solid var(--rule);
-  box-shadow: 0 16px 38px rgba(35, 43, 37, 0.09);
+  box-shadow: 0 16px 38px rgba(32,43,37, 0.09);
   max-width: 620px;
   width: 100%;
   padding: clamp(1.8rem, 5vw, 2.8rem);
@@ -146,7 +157,7 @@ main {
 .card-sub {
   font-size: 1rem;
   font-style: italic;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-bottom: 1.6rem;
 }
 .divider {
@@ -176,7 +187,7 @@ main {
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.08em;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-bottom: 0.25rem;
 }
 /* Radios and checkboxes keep their native rendering — everything else
@@ -190,7 +201,7 @@ main {
   font-family: var(--body);
   font-size: 1.05rem;
   border: 0;
-  border-bottom: 1px solid var(--ink-2);
+  border-bottom: 1px solid var(--charcoal);
   border-radius: 0;
   padding: 0.35rem 0;
   outline: none;
@@ -236,8 +247,8 @@ main {
   width: 100%;
   min-height: 3.2rem;
   padding: 1rem;
-  background: var(--ink);
-  border: 2px solid var(--ink);
+  background: var(--forest);
+  border: 2px solid var(--forest);
   border-radius: 2px;
   color: var(--paper);
   font-family: var(--label);
@@ -251,7 +262,7 @@ main {
 }
 .btn-submit:hover { background: var(--chocolate); border-color: var(--chocolate); }
 .btn-submit:disabled { opacity: 0.45; cursor: not-allowed; }
-.btn-submit:disabled:hover { background: var(--ink); border-color: var(--ink); }
+.btn-submit:disabled:hover { background: var(--forest); border-color: var(--forest); }
 /* "Try again" on the error screens — narrower and centered */
 .btn-retry { max-width: 280px; margin: 1.6rem auto 0; }
 
@@ -291,7 +302,7 @@ main {
   gap: 0.35rem;
   background: none;
   border: 0;
-  color: var(--ink-2);
+  color: var(--charcoal);
   font-family: var(--label);
   font-size: 0.74rem;
   font-weight: 500;
@@ -312,7 +323,7 @@ main {
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-2);
+  color: var(--charcoal);
   text-decoration: none;
   border-bottom: 1px solid var(--rose);
   padding-bottom: 2px;
@@ -331,7 +342,7 @@ main {
   margin-bottom: 1rem;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
-.state-note { font-size: 1rem; color: var(--ink-2); }
+.state-note { font-size: 1rem; color: var(--charcoal); }
 
 .success-wrap, .error-wrap { text-align: center; padding: 0.6rem 0; }
 .success-icon, .error-icon { font-size: 2.2rem; margin-bottom: 0.9rem; }
@@ -341,14 +352,14 @@ main {
   font-weight: 400;
   margin-bottom: 0.6rem;
 }
-.success-wrap p, .error-wrap p { color: var(--ink-2); line-height: 1.7; }
+.success-wrap p, .error-wrap p { color: var(--charcoal); line-height: 1.7; }
 .success-love { margin-top: 0.8rem; font-style: italic; color: var(--forest); }
 
 /* ── Footer ─────────────────────────────────── */
 footer {
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid var(--forest);
   background: var(--paper);
-  color: var(--ink-2);
+  color: var(--charcoal);
   text-align: center;
   padding: 1.8rem 20px;
   font-family: var(--label);

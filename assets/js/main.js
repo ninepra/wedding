@@ -6,7 +6,7 @@
     (function () {
       const container = document.getElementById('petals-container');
       if (!container) return;
-      const colors = ['#c6aead', '#294537', '#a8b5ad', '#d0b7a3', '#392820', '#ddd0cc'];
+      const colors = ['#c6aead', '#294537', '#a8b5ad', '#d0b7a3', '#604234', '#ddd0cc'];
       const count  = 28;
 
       for (let i = 0; i < count; i++) {
@@ -219,8 +219,8 @@
 
       // Masthead background — a touch more opaque once the page moves
       document.getElementById('nav').style.background = y > 60
-        ? 'rgba(247,243,235,0.97)'
-        : 'rgba(247,243,235,0.90)';
+        ? 'rgba(245,241,232,0.97)'
+        : 'rgba(245,241,232,0.90)';
 
       // Scroll progress bar
       const totalScroll = document.documentElement.scrollHeight - window.innerHeight;

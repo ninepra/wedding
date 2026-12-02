@@ -11,7 +11,7 @@
   padding: 0.9rem 1.1rem;
   font-size: 1rem;
   line-height: 1.7;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-bottom: 2rem;
 }
 
@@ -44,7 +44,7 @@
 }
 .btn-method:hover {
   border-top-color: var(--forest);
-  box-shadow: 0 10px 26px rgba(35, 43, 37, 0.1);
+  box-shadow: 0 10px 26px rgba(32,43,37, 0.1);
 }
 .btn-method:active { transform: scale(0.99); }
 .btn-method-icon { font-size: 1.5rem; line-height: 1; }
@@ -70,7 +70,7 @@
 
 /* ── Transfer slip upload ───────────────────── */
 .slip-upload-area {
-  border: 1px dashed var(--ink-2);
+  border: 1px dashed var(--charcoal);
   background: transparent;
   padding: 1.6rem 1.2rem;
   text-align: center;
@@ -89,7 +89,7 @@
   font-family: var(--label);
   font-size: 0.74rem;
   line-height: 1.6;
-  color: var(--ink-2);
+  color: var(--charcoal);
 }
 .slip-name {
   font-family: var(--label);

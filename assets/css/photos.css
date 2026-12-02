@@ -6,7 +6,7 @@
 
 /* ── File picker ────────────────────────────── */
 .file-zone {
-  border: 1px dashed var(--ink-2);
+  border: 1px dashed var(--charcoal);
   background: transparent;
   padding: 1.8rem 1.2rem;
   text-align: center;
@@ -31,7 +31,7 @@
   font-family: var(--label);
   font-size: 0.72rem;
   line-height: 1.7;
-  color: var(--ink-2);
+  color: var(--charcoal);
 }
 
 /* ── Chosen files ───────────────────────────── */
@@ -72,7 +72,7 @@
 .file-status {
   font-family: var(--label);
   font-size: 0.7rem;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-top: 1px;
 }
 .file-status.error { color: var(--error); }
@@ -81,7 +81,7 @@
   flex-shrink: 0;
   background: none;
   border: 0;
-  color: var(--ink-2);
+  color: var(--charcoal);
   font-size: 1rem;
   padding: 4px;
   cursor: pointer;
@@ -95,7 +95,7 @@
   font-family: var(--label);
   font-size: 0.76rem;
   letter-spacing: 0.06em;
-  color: var(--ink-2);
+  color: var(--charcoal);
   margin-bottom: 0.6rem;
 }
 
